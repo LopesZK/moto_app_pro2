@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>MotoFinder</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+
+    <div
+        id="loginBox"
+        class="login-screen"
+    >
+
+        <div class="login-box">
+
+            <h1>MotoFinder</h1>
+
+            <p>
+                Plataforma inteligente de busca de motos
+            </p>
+
+            <input
+                type="text"
+                id="cpf"
+                placeholder="CPF"
+            >
+
+            <input
+                type="password"
+                id="senha"
+                placeholder="Senha"
+            >
+
+            <button onclick="login()">
+
+                Entrar
+
+            </button>
+
+            <div
+                class="link"
+                onclick="mostrarCadastro()"
+            >
+
+                Não possui conta? Cadastre-se
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CADASTRO -->
+
+    <div
+        id="cadastroBox"
+        class="login-screen hidden"
+    >
+
+        <div class="login-box">
+
+            <h1>Cadastro</h1>
+
+            <p>
+                Crie sua conta
+            </p>
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome"
+            >
+
+            <input
+                type="text"
+                id="cpf_cad"
+                placeholder="CPF"
+            >
+
+            <input
+                type="password"
+                id="senha_cad"
+                placeholder="Senha"
+            >
+
+            <label
+                style="
+                display:flex;
+                align-items:center;
+                gap:10px;
+                margin-bottom:20px;
+                "
+            >
+
+                <input
+                    type="checkbox"
+                    id="adminCheck"
+                >
+
+                Sou administrador
+
+            </label>
+
+            <button onclick="cadastrar()">
+
+                Cadastrar
+
+            </button>
+
+            <div
+                class="link"
+                onclick="mostrarLogin()"
+            >
+
+                Já possui conta? Login
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- APP -->
+
+    <div
+        id="app"
+        class="hidden"
+    >
+
+        <!-- HEADER -->
+
+        <header>
+
+            <div class="logo-area">
+
+                <h1>MotoFinder</h1>
+
+                <p>
+                    Plataforma inteligente de busca de motos
+                </p>
+
+            </div>
+
+            <div class="user-box">
+
+                <span id="usuarioNome">
+
+                    Usuário
+
+                </span>
+
+                <button
+                    class="logout"
+                    onclick="logout()"
+                >
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- SEARCH -->
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="pesquisa"
+                placeholder="Pesquisar MT-03, Z300..."
+            >
+
+            <button onclick="buscar()">
+
+                Buscar
+
+            </button>
+
+        </div>
+
+        <!-- MAIN -->
+
+        <div class="main">
+
+            <!-- CALCULADORA -->
+
+            <div class="calc-box">
+
+                <h2>Calculadora</h2>
+
+                <input
+                    type="number"
+                    id="valor"
+                    placeholder="Valor da moto"
+                >
+
+                <input
+                    type="number"
+                    id="entrada"
+                    placeholder="Entrada"
+                >
+
+                <input
+                    type="number"
+                    id="juros"
+                    placeholder="Juros ao mês (%)"
+                >
+
+                <input
+                    type="number"
+                    id="parcelas"
+                    placeholder="Parcelas"
+                >
+
+                <button onclick="calcular()">
+
+                    Calcular
+
+                </button>
+
+                <button
+                    class="hist-btn"
+                    onclick="window.location.href='historico.html'"
+                >
+
+                    Histórico
+
+                </button>
+
+                <div id="resultadoCalc"></div>
+
+            </div>
+
+            <!-- RESULTADOS -->
+
+            <div
+                id="resultado"
+                class="cards"
+            ></div>
+
+        </div>
+
+    </div>
+
+    <!-- SCRIPT -->
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

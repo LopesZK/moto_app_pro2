@@ -1,0 +1,93 @@
+<!-- historico.html COMPLETO MELHORADO -->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Histórico | MotoFinder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo-area">
+
+            <h1>MotoFinder</h1>
+
+            <p>
+                Histórico completo das suas pesquisas
+            </p>
+
+        </div>
+
+        <div class="user-box">
+
+            <button
+                class="logout"
+                onclick="history.back()"
+            >
+
+                ← Voltar
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- HISTORICO PAGE -->
+
+    <div class="historico-page">
+
+        <!-- ULTIMA MOTO -->
+
+        <div id="ultimaMotoBox"></div>
+
+        <!-- TITULO -->
+
+        <div class="hist-top">
+
+            <h2>
+                Histórico de Pesquisas
+            </h2>
+
+            <span id="totalHistorico">
+
+                0 pesquisas
+
+            </span>
+
+        </div>
+
+        <!-- LISTA -->
+
+        <div
+            id="historico"
+            class="cards"
+        ></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        carregarHistorico();
+
+        carregarUltimaMoto();
+
+    </script>
+
+</body>
+</html>
